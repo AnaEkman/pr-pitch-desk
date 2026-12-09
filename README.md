@@ -1,6 +1,6 @@
-# Pitch Desk
+# PR Pitch Desk
 
-A skill for AI assistants that helps you pitch your own articles to publications without handing the writing to a machine.
+A PR skill for AI assistants. It helps you pitch your own articles, op-eds and expert quotes to publications and journalists, without handing the writing to a machine.
 
 It does the research and checking around a pitch. You write the pitch and you press send.
 
