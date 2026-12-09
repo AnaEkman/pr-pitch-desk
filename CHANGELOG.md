@@ -89,7 +89,8 @@ First version.
 - Ground rules: the skill does not write pitches or articles, does not send anything, does not invent facts, and never suggests one pitch to several editors or an op-ed to more than one outlet at a time
 - With an email tool connected, the skill may save a draft that contains only the user's own words, and says that it did
 - Pitch check runs four passes: rules, fact-check, sounds-automated, editor
-- Timing guidance: send before noon in the editor's time zone early in the week, pitch calendar-tied pieces several weeks ahead
+- Timing guidance: send before noon in the editor's time zone early in the week, pitch calendar-tied pieces several weeks ahead; journalists work through holiday weeks, and slow news periods can be easier for op-eds
+- Format reminders for op-eds, trade bylines, freelance features and expert quotes; a one-time question about the user's employer rules (byline approval, company title or own name); response rules: short answers, a source link for every external fact
 - Tracker template and one worked example with made-up data
 
 Why these choices: journalist surveys from 2026 show most editors reject AI-written pitches, and practitioners report errors when AI output goes out unchecked. The fact-check pass and the editor pass were added after reviewing how other people automate pitching and where it went wrong for them.

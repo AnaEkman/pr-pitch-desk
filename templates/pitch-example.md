@@ -32,7 +32,7 @@ The target matches the second row of `tracker-template.csv`: Example Security Jo
 
 ### a. Rules pass
 
-- **Word count:** about 130 words. Under the 150 limit, but a third of it is the praise line and the bullet list, which carry nothing.
+- **Word count:** about 130 words. Under 150, so no trim flag, but a third of it is the praise line and the bullet list, which carry nothing.
 - **Subject line:** "Exclusive" is fine only if Jordan offers the piece to this outlet alone, and the body never says so. "Timely" has no news peg behind it. "Must-read" is the editor's call, not the author's.
 - **Structure:** no hook. The argument (nobody owns the browser policy) sits in the fourth paragraph. The "why me" line is vague.
 - **Outlet rules:** "Our Example Access platform fixed it" breaks the vendor-neutral rule. Exclusivity is not stated in the body.
