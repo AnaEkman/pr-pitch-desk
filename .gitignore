@@ -1,0 +1,11 @@
+# Your real working files: tracker, pitches, editor contacts, drafts
+private/
+
+# Real trackers kept outside private/ by mistake
+*tracker*.csv
+!templates/tracker-template.csv
+
+# Local and OS files
+.env
+.DS_Store
+Thumbs.db
