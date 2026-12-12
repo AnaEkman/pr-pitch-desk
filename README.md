@@ -79,6 +79,19 @@ To be added after the first month of use: pitches sent, replies, placements, and
 - [Pangram Labs on AI-generated pitches on Featured](https://www.wsbtv.com/news/how-journalists-feel/CNB75FZYCU3RDMUA27SI3AXZ7Q/)
 - [Dark Reading: How to submit a column](https://www.darkreading.com/cyberattacks-data-breaches/how-to-submit-a-column-to-dark-reading)
 
+## Install with Claude Code
+
+```
+claude plugin marketplace add AnaEkman/ekmangtm-skills
+claude plugin install pr-pitch-desk@ekmangtm
+```
+
+Or copy the folder under `skills/` into your own skills folder.
+
+## License
+
+Apache License 2.0. You may use, change and share this, including at work and in client projects. Keep the `LICENSE` and `NOTICE` files with any copy you share. See [LICENSE](LICENSE).
+
 ## Author
 
 Built by Ana Ekman. Feedback and suggestions welcome through Issues.
