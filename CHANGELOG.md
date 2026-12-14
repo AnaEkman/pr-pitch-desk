@@ -1,5 +1,17 @@
 # Changelog
 
+## 0.7.0 (2026-12-14)
+
+Answers to journalist requests start from the user's own opinion.
+
+- Source requests step 5: the user is the expert giving the opinion. The answer is built from the user's own views (what they said and what they published recently) and leads with their position, not a statistic
+- A catalyst or a "why" is answered with the cause (what is changing and why), not a survey number. A statistic is used only when the journalist asked for data and it is fresh, with a stated sample
+- The answer is read line by line as the outlet's readers would read it (for example a CIO), and fixed where they would skip, object or not understand
+- The finished answer comes first, with a short analysis below it: the target reader, what changed after that reader's read, the sources with dates, and which lines are suggestions
+- Ground rule 1 notes this exception: journalist-request answers are built from the user's views. The user still approves and sends every answer
+
+Why: a predictions-roundup answer went through four drafts. The first cited an 18-month-old analyst forecast, the next a vendor's survey offered as the "catalyst", and neither was read as the outlet's readers (CIOs) would read it until the user asked.
+
 ## 0.6.0 (2026-12-10)
 
 Free sources for signals, editors and source requests.
