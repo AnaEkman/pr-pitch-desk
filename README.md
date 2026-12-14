@@ -26,7 +26,7 @@ So the skill automates the parts editors never see and leaves the parts they do 
 | Pitch check | Five passes on your own draft: rules, fact-check, confidentiality, sounds-automated, and a skeptical editor's read |
 | Follow-up | One follow-up, timed three to seven days out, with a suggestion for what to add |
 | Log | A tracker of every pitch, reply and follow-up date |
-| Source requests | Journalist requests ranked by fit, so you answer the right ones |
+| Source requests | A daily sweep of free request services, ranked by fit, with checks on your answer |
 | Full submission | For outlets that want the finished article: seven passes on your own draft: outlet rules, unpublished, promotion, confidentiality, fact-check, sounds-automated, and an editor's readiness verdict |
 
 ## What it will not do

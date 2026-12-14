@@ -1,5 +1,16 @@
 # Changelog
 
+## 0.6.0 (2026-12-10)
+
+Free sources for signals, editors and source requests.
+
+- Radar lists free places to check for leading signals, none needing an account: Google Trends, Hacker News, a set of subreddits, GDELT, job postings, and earnings calls and analyst notes. It says when one is blocked and logs which sources were checked in the sources ledger
+- Radar step 7 runs the Source requests inbox sweep and lists any request that matches an angle
+- Target check finds the editor for free: masthead and guidelines, bylines in the target section, the editor's author page and social profile, and a search for what they have accepted lately. Each fact gets a link and a date. It prefers the published submissions address and never guesses an email from a name pattern
+- Source requests is rebuilt around free services (HARO, Source of Sources, Qwoted Basic, #journorequest) and an inbox sweep. It lists open requests with deadlines in the user's time zone, drops expired, off-lane, anonymous and paid requests, ranks the rest, checks the user's answer (under 200 words, answers in the first sentence), logs each answer and looks for published coverage once a month. On a schedule it produces only the ranked list
+
+Why: the earlier steps assumed paid tools or a request service the user might not have. The free versions cover the same ground and keep every step checkable.
+
 ## 0.5.2 (2026-11-27)
 
 Radar keeps a record of its sources and looks for bad news on purpose.

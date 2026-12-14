@@ -41,11 +41,21 @@ Find angles worth pitching this week.
 
 1. **Scheduled events first.** These are the only near-certain predictions. For the next four to twelve weeks in the user's lane, list: conferences and vendor events, product launches and end-of-support dates, licensing or pricing changes taking effect, regulation deadlines, annual reports and surveys due out, and themes on target outlets' editorial calendars (often on their advertising or media-kit pages).
 2. **Leading signals.** Look for early movement that has not reached mainstream coverage yet: rising search interest, questions repeating in practitioner forums and communities, analyst notes, funding and acquisitions, job postings for a new skill, and what adjacent industries are already dealing with.
+
+   Free places to check, all without an account:
+   - **Google Trends** (trends.google.com): compare two or three terms over 12 months and 90 days. A steady climb is a signal; a single spike is news.
+   - **Hacker News** (news.ycombinator.com, search at hn.algolia.com): what builders are arguing about, often months before trade press.
+   - **Reddit**: r/sales, r/salesops, r/SaaS, r/ChatGPTPro and r/ArtificialInteligence. Repeated "how do I" or "has anyone" questions are the best sign of a real problem.
+   - **GDELT** (gdeltproject.org): free global news search with a timeline, to see whether coverage of a term is rising or flat.
+   - **Job postings**: search LinkedIn or Indeed for a new skill or title (for example "AI agent" with "sales"). A jump in postings shows companies are spending.
+   - **Earnings call and analyst notes**: search the topic with "earnings call" for the last quarter.
+
+   If one is blocked or needs a login, say so and use the others. Record which sources were checked in the sources ledger.
 3. **Recent news.** Reports, incidents and announcements from the past two weeks. Treat these as lagging: useful for a peg, late for a prediction.
 4. **Convergence rule.** Call something "emerging" only when at least two independent signals point the same way. Name the signals. One signal is a note in the log, not an angle.
 5. **Stage.** Label each topic early, rising or peak. Favor early and rising for bylines. Peak topics are crowded: suggest them only for fast expert quotes.
 6. **Lead time.** Compare the outlet's lead time with the event or expected peak, and give a "pitch by" date. Themed issues often need pitches months ahead.
-7. Check for open journalist source requests if the user has access to a request service.
+7. Run the Source requests inbox sweep (mode 6) and list any request that matches an angle.
 8. Return **three angles**, each with:
    - **The argument** in one sentence. A position someone could disagree with, not a topic.
    - **The signals** behind it, with links and dates, and its stage.
@@ -93,7 +103,13 @@ Before the user writes, confirm the outlet and editor are right.
 3. **Check for paid routes.** Note any paid option beside the free one, such as a fast-track fee, a sponsored article or a paid contributor network. Recommend the free route and say what the paid ones cost. A paid placement is weaker proof than an earned byline.
 4. **Check the site is the right one.** Confirm the domain belongs to the publication the user means. Look-alike names and domains exist.
 5. Read the last eight to ten pieces in the target section. Report: typical length, how they open, whether similar authors get published, and whether this angle has already run.
-6. Name the right editor and where that came from. If you cannot confirm who handles submissions, say so.
+6. **Find the editor, free.** Name the right editor and where that came from. Check, in order:
+   - The outlet's masthead, staff or contact page, and the contributor guidelines (they often name the editor or a submissions address).
+   - Bylines and "edited by" lines on the last eight to ten pieces in the target section.
+   - The editor's author page on the outlet, and their LinkedIn or Bluesky profile, to confirm they still work there and cover this beat now.
+   - A search for the editor's name with "contributed" or "guest post" to see what they have accepted lately.
+
+   Give the link for each fact and the date you read it. Prefer the outlet's published submissions address over a personal email. Do not guess an email address from a name pattern. If you cannot confirm who handles submissions, say so.
 7. Check the tracker for the last contact with this outlet and editor.
 8. **Check the employer's own publications.** Read the user's employer's blog, newsroom and recent posts on the same topic. Flag it if the employer sells a service the angle argues for, or has published a similar argument or framework. The outlet may read the piece as promotional, and a framework that mirrors a colleague's is not the user's own work. Suggest a different angle, or a disclosure in the note to editors.
 9. Give a plain verdict: good fit, wrong section, or pick another outlet.
@@ -154,11 +170,24 @@ After each pitch, follow-up or reply, update the tracker: publication, section, 
 
 ### 6. Source requests
 
-When the user wants to answer journalist requests for expert quotes:
+When the user wants to answer journalist requests for expert quotes, or asks for "today's requests".
 
-1. Rank open requests by fit with the user's lane and by deadline.
-2. For the top three, say what the journalist is asking and what a strong answer would contain.
-3. The user writes the answer. Run the fact-check, confidentiality and sounds-automated passes on it.
+**Where requests come from (all free):**
+- **HARO** (helpareporter.com): free daily newsletter, run by Featured since 2025.
+- **Source of Sources**: free daily emails, sorted by category.
+- **Qwoted Basic**: free, but only 2 pitches a month and a 2-hour delay. Save it for requests that are a near-perfect fit.
+- **#journorequest** on Bluesky and X: search it for the user's lane, mostly UK outlets.
+
+**Inbox sweep.** If a mail connector is available, search the last 24 to 48 hours of mail from these services (a label such as "Source requests" makes this faster). If not, ask the user to paste the day's emails.
+
+1. List every open request with outlet, journalist, topic, deadline (converted to the user's time zone) and where it came from. Drop anything past its deadline or under a few hours away.
+2. Drop requests outside the user's lane, anonymous requests that hide the outlet, and paid placements dressed as requests ("sponsored", "contributor fee", "package").
+3. Rank what is left by fit with the user's lane, outlet quality against the target list, and deadline.
+4. For the top three, say what the journalist is asking, what a strong answer would contain, and the question only the user can answer: the field experience, number or story that makes the answer theirs. Name the outlet's audience in one line.
+5. The user writes the answer and sends it. Do not reply on the platform or by email. Run the fact-check, confidentiality and sounds-automated passes on the user's draft, and check it is under 200 words and answers the question in the first sentence.
+6. Log each answer in the tracker with the request, outlet, journalist, date sent and status, so a later mention can be traced. Coverage from requests is often published without notice: once a month, search the user's name with each outlet answered to catch it.
+
+When run on a schedule with no one present, produce only the ranked list. Do not draft, save or send anything.
 
 ### 7. Full submission
 
